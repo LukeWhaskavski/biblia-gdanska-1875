@@ -16,3 +16,5 @@
 <li>W pojedynczych przypadkach błędy w tekście zostały skorygowane na podstawie tekstu Biblii Brzeskiej.</li>
 </ol>
 <p>Poza wyżej wymienionymi przypadkami niniejszy tekst został wiernie odtworzony na podstawie wydania Biblii Gdańskiej (Warszawa, nakładem Adolfa Kantora, 1875).</p>
+<h2>Jak korzystać z modułów?</h2>
+<p>Aby skorzystać z modułów biblijnych dostępnych w tym repozytorium, skorzystaj z <a href="https://github.com/LukeWhaskavski/biblia-gdanska-1875/blob/main/Instalacja.md">instrukcji instalacji</a>.
