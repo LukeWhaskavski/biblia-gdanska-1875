@@ -45,7 +45,7 @@
 | 4 Moj | 13 | 27 | puszszą | puszczą | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=170) | BG1632 |
 | 4 Moj | 14 | 5 | wszytkiem | wszystkim | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=171) | BG1632 |
 | 4 Moj | 14 | 16 | przysiągł: | przysiągł, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=171) | Korekta wg. BG1632 - przecinek |
-| 4 Moj | 16 | 26 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=175) | Od tego wersetu w BG1875 występuje już tylko forma snać |
+| 4 Moj | 16 | 26 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=175) | Od tego wersetu w BG1875 występuje już tylko forma snać. |
 | 4 Moj | 20 | 4 | puszczę | puszczą | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=179) | BG1632 |
 | 4 Moj | 25 | 18 | siostra | siostrę | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=186) | BG1632 |
 | 4 Moj | 31 | 39 | tysięci | tysięcy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=193) | BG1632 |
