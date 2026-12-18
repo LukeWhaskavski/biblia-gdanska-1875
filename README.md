@@ -17,6 +17,6 @@
 </ol>
 <p>Poza wyżej wymienionymi przypadkami niniejszy tekst został wiernie odtworzony na podstawie wydania Biblii Gdańskiej (Warszawa, nakładem Adolfa Kantora, 1875).</p>
 <h2>Wykaz zmian względem wydania 1875</h2>
-<a href="https://github.com/LukeWhaskavski/biblia-gdanska-1875/blob/main/Lista_zmian.md">Lista zmian<a/>.
+<a href="https://github.com/LukeWhaskavski/biblia-gdanska-1875/blob/main/Lista_zmian.md">Lista zmian<a/> oraz poprawek względem wydania drukowanego.
 <h2>Jak korzystać z modułów?</h2>
 <p>Aby skorzystać z modułów biblijnych dostępnych w tym repozytorium, skorzystaj z <a href="https://github.com/LukeWhaskavski/biblia-gdanska-1875/blob/main/Instalacja.md">instrukcji instalacji</a>.
