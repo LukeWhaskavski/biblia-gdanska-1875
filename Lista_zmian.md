@@ -10,7 +10,7 @@
 | 1 Moj | 23 | 6 | progrzebać | pogrzebać | | Słownik Polszczyzny XVI wieku. |
 | 1 Moj | 24 | 49 | Przetóż | Przetoż | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=40) | BG1632 |
 | 1 Moj | 32 | 25 | przemódz, | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=51) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
-| 1 Moj | 38 | 25 | czyjto; | czyj to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=58) | BG1632 |
+| 1 Moj | 38 | 25 | czyjto | czyj to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=58) | BG1632 |
 | 1 Moj | 40 | 16 | w śnie | we śnie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=59) | BG1632 |
 | 1 Moj | 41 | 32 | pośpiesza | pospiesza | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=61) | BG1632 |
 | 1 Moj | 43 | 8 | abyśmi | abyśmy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=63) | BG1632 |
@@ -19,7 +19,7 @@
 | 2 Moj | 5 | 19 | : | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=77) | Korekta wg. BG1632 - kropka na końcu |
 | 2 Moj | 8 | 29 | nie kłama | niekłama | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=80) | BG1632 |
 | 2 Moj | 12 | 27 | zchylił | schylił | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=85) | BG1632 |
-| 2 Moj | 14 | 25 | pozrucał; | pozrzucał | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=87) | BG1632 |
+| 2 Moj | 14 | 25 | pozrucał | pozrzucał | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=87) | BG1632 |
 | 2 Moj | 19 | 16 | po ranu | poranu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=92) | BG1632 |
 | 2 Moj | 19 | 21 | : | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=93) | Korekta wg. BG1632 - kropka na końcu |
 | 2 Moj | 29 | 28 | Aarononwi | Aaronowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=104) | BG1632 |
@@ -30,10 +30,10 @@
 | 3 Moj | 11 | 10 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=129) | BG1632 |
 | 3 Moj | 14 | 10 | trzydziesiąte | trzy dziesiąte | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=133) | BG1632 |
 | 3 Moj | 19 | 1 | Mojżesza | Mojżesza, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=140) | Korekta wg. BG1632 - brak przecinka |
-| 3 Moj | 19 | 18 | niechowaj; | nie chowaj | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=140) | BG1632 |
-| 3 Moj | 23 | 5 | dwioma; | dwiema | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=145) | BG1632 |
+| 3 Moj | 19 | 18 | niechowaj | nie chowaj | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=140) | BG1632 |
+| 3 Moj | 23 | 5 | dwioma | dwiema | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=145) | BG1632 |
 | 3 Moj | 23 | 15 | nie będzie | niech będzie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=145) | BG1632 |
-| 3 Moj | 26 | 38 | pożrze; | pożre | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n133/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| 3 Moj | 26 | 38 | pożrze | pożre | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n133/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 3 Moj | 27 | 20 | odkupione | odkupiona | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=152) | BG1632 |
 | 4 Moj | 1 | 8 | Isaszarowego | Isascharowego | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=153) | BG1632 |
 | 4 Moj | 3 | 37 | kotły | kołki | [Skan](https://brestbible.eu/new/OT04Numeri.htm#3) | Prawdopodobnie błąd zecerski obecny w pierwszym wydaniu BG. BB - Kołkow |
