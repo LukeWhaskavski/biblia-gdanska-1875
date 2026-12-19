@@ -2,14 +2,14 @@
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
 | 1 Moj | 1 | 2 | niekstałtowna | niekształtowna | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n7/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Moj | 2 | 23 | mężatka | mężatką | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=20) | BG1632 |
-| 1 Moj | 3 | 3 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=20) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
+| 1 Moj | 3 | 3 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=20) | BG1632 oraz Słownik Polszczyzny XVI wieku |
 | 1 Moj | 5 | 25 | lata | lat | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=24) | BG1632 |
-| 1 Moj | 11 | 4 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=29) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
+| 1 Moj | 11 | 4 | snać | snadź | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=29) | BG1632 oraz Słownik Polszczyzny XVI wieku |
 | 1 Moj | 21 | 9 | Abahamowi | Abrahamowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=36) | BG1632 |
 | 1 Moj | 23 | 5 | opowiedzieli | odpowiedzieli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=38) | BG1632 |
-| 1 Moj | 23 | 6 | progrzebać | pogrzebać | | Słownik Polszczyzny XVI wieku. |
+| 1 Moj | 23 | 6 | progrzebać | pogrzebać | | Słownik Polszczyzny XVI wieku |
 | 1 Moj | 24 | 49 | Przetóż | Przetoż | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=40) | BG1632 |
-| 1 Moj | 32 | 25 | przemódz, | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=51) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
+| 1 Moj | 32 | 25 | przemódz, | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=51) | BG1632 oraz Słownik Polszczyzny XVI wieku |
 | 1 Moj | 38 | 25 | czyjto | czyj to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=58) | BG1632 |
 | 1 Moj | 40 | 16 | w śnie | we śnie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=59) | BG1632 |
 | 1 Moj | 41 | 32 | pośpiesza | pospiesza | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=61) | BG1632 |
@@ -72,7 +72,7 @@
 | Sędz | 9 | 15 | jeźli | Jeźli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=279) | BG1632 |
 | Sędz | 15 | 19 | Duch | duch | | Chodzi o ducha ludzkiego, a nie Bożego. |
 | Sędz | 16 | 5 | przemódz; | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=287) | BG1632 |
-| Sędz | 19 | 4 | u niego, | u niego (brak przecinka) | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=291) | BG1632/60, BG1980 - |
+| Sędz | 19 | 4 | u niego, | u niego (brak przecinka) | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=291) | BG1632/60, BG1980 |
 | Sędz | 19 | 11 | to tego miasta | do tego miasta | [Skan](https://brestbible.eu/new/OT07Judicum.htm#19) | Błąd zecerski w BG, korekta wg. BB |
 | 1 Sam | 8 | 7 | na nimi | nad nimi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=307) | BG1632 |
 | 1 Sam | 13 | 18 | Soboim | Seboim | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=312) | BG1632 |
@@ -91,10 +91,10 @@
 | 1 Król | 15 | 25 | Izraelski | Izraelskie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=389) | BG1632 |
 | 1 Król | 20 | 25 | stoczemy | stoczymy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/354/mode/2up?ui=embed&wrapper=false) | BG1879 |
 | 2 Król | 2 | 18 | niech | nich | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=402) | BG1632 |
-| 2 Król | 3 | 7 | odemnie, zemną | ode mnie, ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=403) | BG1632, 1810 - |
+| 2 Król | 3 | 7 | odemnie, zemną | ode mnie, ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=403) | BG1632, BG1810 |
 | 2 Król | 4 | 9 | tedy | tędy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=404) | BG1632 |
-| 2 Król | 4 | 34 | ust jego | ust jego, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 - |
-| 2 Król | 4 | 36 | , | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 - |
+| 2 Król | 4 | 34 | ust jego | ust jego, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 |
+| 2 Król | 4 | 36 | , | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 |
 | 2 Król | 18 | 11 | Gazan; | Gozan | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=423) | BG1632, BB |
 | 2 Król | 21 | 1 | dwunastym roku; | We dwunastu lat | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=427) | BG1632, BG1810 |
 | 2 Król | 23 | 28 | opisane | opisano | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=431) | BG1632, BG1810 |
@@ -119,7 +119,7 @@
 | Neh | 9 | 17 | czynił, | czynił | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=525) | BG1632, BG1810 |
 | Neh | 9 | 29 | niesłuchali; | nie słuchali | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=526) | BG1632, BG1810 |
 | Neh | 11 | 11 | Mesullamego | Mesullamowego | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=528) | BG1632 |
-| Neh | 12 | 4 | : | , | [Skan](https://polona.pl/item-view/53874096-dde8-4616-94da-23e5fe231eb5?page=553) | BG1810 - |
+| Neh | 12 | 4 | : | , | [Skan](https://polona.pl/item-view/53874096-dde8-4616-94da-23e5fe231eb5?page=553) | BG1810 |
 | Neh | 12 | 42 | Elazar | Eleazar | [Skan](https://archive.org/details/biblijawietatoje00wars/page/478/mode/2up?ui=embed&wrapper=false) | BG1879 |
 | Ester | 8 | 3 | niego | jego | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=538) | BG1632 |
 | Ester | 9 | 2 | którzy | , którzy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=539) | BG1632, BG1810 |
@@ -135,7 +135,7 @@
 | Ijob | 33 | 8 | moich | twoich | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
 | Ijob | 33 | 9 | niemasz | nie masz | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
 | Ijob | 33 | 29 | trzykroć | trzy kroć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=562) | BG1632, BG1810 |
-| Ijob | 39 | 13 | powleka | powłóczyć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=566) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
+| Ijob | 39 | 13 | powleka | powłóczyć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=566) | BG1632 oraz Słownik Polszczyzny XVI wieku |
 | Ijob | 39 | 16 | bocianowani | bocianowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=566) | BG1632 |
 | Ps | 9 | 13 | mają | ma ją | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=572) | BG1632, BG1810 |
 | Ps | 9 | 14 | nademną | nade mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=572) | BG1632 |
@@ -167,13 +167,13 @@
 | Iz | 9 | 6 | książę | Książę | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=685) | BG1632 |
 | Iz | 10 | 17 | płomieniom | płomieniem | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=686) | BG1632 |
 | Iz | 11 | 2 | uszów Pańskiej | bojaźni Pańskiéj | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=687) | BG1632 |
-| Iz | 17 | 5 | Azur | Asur | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=691) | BG1632, BG1810 - Assur; BG1980 - Asur |
+| Iz | 17 | 5 | Azur | Asur | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=691) | BG1632, BG1810 Assur; BG1980 - Asur |
 | Iz | 28 | 4 | skorożrzy | skołoźrzy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=698) | BG1632 |
 | Iz | 36 | 16 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=705) | BG1632 |
 | Iz | 49 | 11 | powyższone | odwyższone | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=717) | BG1632 |
 | Jer | 2 | 29 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=733) | BG1632 |
 | Jer | 13 | 13 | obywatel | obywateli | [Skan](https://archive.org/details/biblijawietatoje00wars/page/690/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| Jer | 15 | 9 | nieprzyjaciółmy | nieprzyjaciół | [Skan](https://archive.org/details/biblijawietatoje00wars/page/692/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| Jer | 15 | 14 | nieprzyjaciółmy | nieprzyjaciołmi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=747) | BG1632 |
 | Jer | 20 | 4 | ręcę | ręce | [Skan](https://archive.org/details/biblijawietatoje00wars/page/696/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Jer | 22 | 21 | usłuchałeś | usłuchałaś | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=754) | BG1632 |
 | Jer | 26 | 16 | niema | Nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=759) | BG1632 |
@@ -268,7 +268,7 @@
 | Dzie | 27 | 7 | zwolna | z wolna | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1292) | BG1632 |
 | Dzie | 27 | 40 | powietrze | po wietrze | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1293) | BG1632 |
 | Rzym | 1 | 12 | spółeczną | społeczną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1295) | BG1632 |
-| Rzym | 1 | 30 | wynalascy | wynalazcy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1296) | BG1632, BG1810 oraz Słownik Polszczyzny XVI wieku. |
+| Rzym | 1 | 30 | wynalascy | wynalazcy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1296) | BG1632, BG1810 oraz Słownik Polszczyzny XVI wieku |
 | Rzym | 7 | 3 | cudzołożnica | cudzołożnicą | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1301) | BG1632, BG1810 |
 | Rzym | 8 | 34 | za nimi | za nami | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1302) | BG1632, BG1810 |
 | Rzym | 10 | 8 | cóż mówi: | cóż mówi? | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1304) | BG1632 |
@@ -298,7 +298,7 @@
 | Gal | 5 | 26 | jedny drugim | jedni drugim | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1340) | BG1632 |
 | Efez | 2 | 12 | spółeczności | społeczności | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1342) | BG1632 |
 | Efez | 3 | 9 | spółeczność | społeczność | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1343) | BG1632 |
-| Efez | 4 | 15 | rośmy | rośćmy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1344) | BG1632 i Słownik Polszczyzny XVI wieku. |
+| Efez | 4 | 15 | rośmy | rośćmy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1344) | BG1632 i Słownik Polszczyzny XVI wieku |
 | Efez | 6 | 1 | brak słowa rzecz | rzecz sprawiedliwa | [Skan](https://brestbible.eu/new/NT10Ephesios.htm#6) | Patrz BB - rzecz sprawiedliwa |
 | Filip | 1 | 5 | spółeczność | społeczność | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1347) | BG1632 |
 | Filip | 1 | 9 | oto | o to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1347) | BG1632 |
