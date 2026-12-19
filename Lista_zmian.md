@@ -133,7 +133,7 @@
 | Ijob | 31 | 33 | moja | moje | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=560) | BG1632, BG1810 |
 | Ijob | 32 | 14 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
 | Ijob | 33 | 8 | moich | twoich | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
-| Ijob | 33 | 9 | nie masz | nie masz | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
+| Ijob | 33 | 9 | niemasz | nie masz | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
 | Ijob | 33 | 29 | trzykroć | trzy kroć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=562) | BG1632, BG1810 |
 | Ijob | 39 | 13 | powleka | powłóczyć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=566) | BG1632 oraz Słownik Polszczyzny XVI wieku. |
 | Ijob | 39 | 16 | bocianowani | bocianowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=566) | BG1632 |
