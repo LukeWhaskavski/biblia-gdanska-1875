@@ -209,7 +209,7 @@
 | Ps | 105 | 42 | świetobliwości | świętobliwości | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n576/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Ps | 113 | 3 | nich | niech | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=626) | BG1632 |
 | Ps | 115 | 1 | imienowi | imieniowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=626) | BG1632 |
-| Ps | 118 | 7 | zemną; | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=627) | BG1632 |
+| Ps | 118 | 7 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=627) | BG1632 |
 | Ps | 119 | 4 | streżono | strzeżono | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=628) | BG1632 |
 | Ps | 119 | 15 | przypatruje | przypatruję | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=628) | BG1632 |
 | Ps | 119 | 119 | Odzrucasz | Odrzucasz | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=630) | BG1632 |
