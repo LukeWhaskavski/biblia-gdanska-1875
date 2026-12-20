@@ -10,6 +10,7 @@
 | 1 Moj | 23 | 6 | progrzebać | pogrzebać | | Słownik Polszczyzny XVI wieku |
 | 1 Moj | 24 | 49 | Przetóż | Przetoż | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=40) | BG1632 |
 | 1 Moj | 32 | 25 | przemódz, | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=51) | BG1632 oraz Słownik Polszczyzny XVI wieku |
+| 1 Moj | 33 | 1 | roździelił | rozdzielił | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n39/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Moj | 33 | 19 | an | na | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n41/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Moj | 34 | 20 | brami | bramy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n41/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Moj | 38 | 25 | czyjto | czyj to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=58) | BG1632 |
