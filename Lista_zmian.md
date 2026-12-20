@@ -136,6 +136,7 @@
 | 2 Król | 23 | 29 | Asyryjskiemu | Assyryjskiemu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=431) | BG1632 |
 | 2 Król | 24 | 5 | zapisane | zapisano | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=431) | BG1632, BG1810 |
 | 1 Kron | 2 | 21 | Heron | Hesron | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n398/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| 1 Kron | 5 | 26 | Asyryjskiego | Assyryjskiego | [Skan](https://archive.org/details/biblijawietatoje00wars/page/394/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Kron | 6 | 17 | Semej | Semei | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=440) | BG1632 |
 | 1 Kron | 6 | 39 | brat jego Azaf | brat jego Asaf | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=440) | BG1632 |
 | 1 Kron | 10 | 12 | ciało synów | ciała synów | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=445) | BG1632 |
