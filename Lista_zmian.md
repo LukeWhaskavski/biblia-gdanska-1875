@@ -95,7 +95,7 @@
 | Sędz | 9 | 15 | jeźli | Jeźli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=279) | BG1632 |
 | Sędz | 14 | streszczenie | 16—20 | 15—20 | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n259/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Sędz | 15 | 19 | Duch | duch | | Chodzi o ducha ludzkiego, a nie Bożego. |
-| Sędz | 16 | 5 | przemódz; | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=287) | BG1632 |
+| Sędz | 16 | 5 | przemódz | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=287) | BG1632 |
 | Sędz | 19 | 4 | u niego, | u niego (brak przecinka) | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=291) | BG1632/60, BG1980 |
 | Sędz | 19 | 11 | to tego miasta | do tego miasta | [Skan](https://brestbible.eu/new/OT07Judicum.htm#19) | Błąd zecerski w BG, korekta wg. BB |
 | Rut | 3 | 10 | Blogosławionaś | Błogosławionaś | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n270/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -134,8 +134,8 @@
 | 2 Król | 4 | 34 | ust jego | ust jego, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 |
 | 2 Król | 4 | 36 | , | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1810 |
 | 2 Król | 17 | 13 | Nąwróćcie | Nawróćcie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n385/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| 2 Król | 18 | 11 | Gazan; | Gozan | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=423) | BG1632, BB |
-| 2 Król | 21 | 1 | dwunastym roku; | We dwunastu lat | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=427) | BG1632, BG1810 |
+| 2 Król | 18 | 11 | Gazan | Gozan | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=423) | BG1632, BB |
+| 2 Król | 21 | 1 | dwunastym roku | We dwunastu lat | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=427) | BG1632, BG1810 |
 | 2 Król | 21 | 19 | królawać | królować | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n391/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Król | 23 | 28 | opisane | opisano | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=431) | BG1632, BG1810 |
 | 2 Król | 23 | 29 | Asyryjskiemu | Assyryjskiemu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=431) | BG1632 |
@@ -164,7 +164,7 @@
 | Neh | 7 | 31 | dwa, | dwa; | [Skan](https://archive.org/details/biblijawietatoje00wars/page/472/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Neh | 8 | 12 | i nauczano | ich nauczano | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=524) | BG1632, BG1810 |
 | Neh | 9 | 17 | czynił, | czynił | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=525) | BG1632, BG1810 |
-| Neh | 9 | 29 | niesłuchali; | nie słuchali | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=526) | BG1632, BG1810 |
+| Neh | 9 | 29 | niesłuchali | nie słuchali | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=526) | BG1632, BG1810 |
 | Neh | 11 | 11 | Mesullamego | Mesullamowego | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=528) | BG1632 |
 | Neh | 12 | 4 | : | , | [Skan](https://polona.pl/item-view/53874096-dde8-4616-94da-23e5fe231eb5?page=553) | BG1810 |
 | Neh | 12 | 42 | Elazar | Eleazar | [Skan](https://archive.org/details/biblijawietatoje00wars/page/478/mode/2up?ui=embed&wrapper=false) | BG1879 |
@@ -174,8 +174,8 @@
 | Ijob | 2 | 7 | Wszedłszy | Wyszedłszy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=542) | BG1632 |
 | Ijob | 5 | 23 | okrótny | okrutny | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=544) | BG1632 |
 | Ijob | 8 | 17 | ródłem | źrzódłem | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=546) | BG1632 |
-| Ijob | 15 | 18 | mędrzy; | mądrzy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=551) | BG1632, BG1810 |
-| Ijob | 21 | 4 | niema; | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=554) | BG1632 |
+| Ijob | 15 | 18 | mędrzy | mądrzy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=551) | BG1632, BG1810 |
+| Ijob | 21 | 4 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=554) | BG1632 |
 | Ijob | 21 | 14 | Odejde... niź chcemy | Odejdź... nie chcemy | [Skan](https://polona.pl/item-view/53874096-dde8-4616-94da-23e5fe231eb5?page=581) | BG1810 |
 | Ijob | 29 | 18 | gniazdzie | gniaździe | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=559) | BG1632 |
 | Ijob | 31 | 33 | moja | moje | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=560) | BG1632, BG1810 |
@@ -199,7 +199,7 @@
 | Ps | 40 | 3 | miecz | mię | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=588) | BG1632, BG1810 |
 | Ps | 45 | 9 | twoję | twoje | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=591) | BG1632 |
 | Ps | 55 | 15 | spółecznie | społecznie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=595) | BG1632 |
-| Ps | 56 | 2 | nademną; | nade mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=595) | BG1632 |
+| Ps | 56 | 2 | nademną | nade mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=595) | BG1632 |
 | Ps | 57 | 2 | nademną | nade mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=596) | BG1632 |
 | Ps | 59 | 6 | wyszystkie | wszystkie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n551/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Ps | 73 | 16 | tu | to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=604) | BG1632 |
@@ -241,7 +241,7 @@
 | Jer | 40 | 4 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=775) | BG1632 |
 | Jer | 40 | 5 | Judzkiemi | Judzkiemi, | [Skan](https://archive.org/details/biblijawietatoje00wars/page/718/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Jer | 41 | 17 | Bethlehemu | Betlehemu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=777) | BG1632, BG1810 |
-| Tren | 1 | 17 | Sydońska; | Syońska | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=792) | BG1632, BG1810 |
+| Tren | 1 | 17 | Sydońska | Syońska | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=792) | BG1632, BG1810 |
 | Tren | 4 | 14 | mażąć | mażąc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=796) | BG1632 |
 | Ezech | 1 | 22 | i z wierzchu | ich z wierzchu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=798) | BG1632, BG1810 |
 | Ezech | 7 | 20 | nieczytość | nieczystość | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=802) | BG1632 |
@@ -269,7 +269,7 @@
 | Zach | 1 | 21 | przestraszli | przestraszyli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=904) | BG1632 |
 | Zach | 2 | 5 | ja | Ja | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=904) | BG1632, BG1810 |
 | Zach | 4 | 1 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=905) | BG1632 |
-| Zach | 5 | 5 | zemną; | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=906) | BG1632 |
+| Zach | 5 | 5 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=906) | BG1632 |
 | Zach | 11 | 14 | parąbałem | porąbałem | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=910) | BG1632 |
 | Mal | 2 | 6 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=914) | BG1632 |
 | Mat | 3 | 17 | upadobało | upodobało | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1139) | BG1632 |
@@ -277,7 +277,7 @@
 | Mat | 5 | 44 | maję | mają | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1141) | BG1632 |
 | Mat | 6 | 30 | was? o mało wierni! | was, o małowierni? | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1143) | BG1632 |
 | Mat | 9 | 4 | widcąc | widząc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1145) | BG1632 |
-| Mat | 13 | 21 | niema; | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1151) | BG1632 |
+| Mat | 13 | 21 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1151) | BG1632 |
 | Mat | 14 | 2 | onto | on to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1152) | BG1632, BG1810 |
 | Mat | 14 | 3 | Herodyjada | Herodyjady | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1152) | BG1632 |
 | Mat | 18 | 14 | ojca | Ojca | [Skan](https://archive.org/details/biblijawietatoje00wars/page/20/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -322,7 +322,7 @@
 | Jan | 8 | 29 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1242) | BG1632 |
 | Jan | 8 | 42 | tedybyści | tedybyście | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1242) | BG1632 |
 | Jan | 10 | 13 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1244) | BG1632 |
-| Jan | 11 | 39 | Maryja; | Marta | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1246) | BG1632 |
+| Jan | 11 | 39 | Maryja | Marta | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1246) | BG1632 |
 | Jan | 13 | 34 | spółecznie | społecznie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1249) | BG1632 |
 | Jan | 14 | 10 | ja | Ja | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1250) | BG1632 |
 | Jan | 15 | 10 | prykazania | przykazania | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n976/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -340,7 +340,7 @@
 | Dzie | 19 | 10 | żydowie | Żydowie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1282) | BG1632 |
 | Dzie | 20 | 34 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1284) | BG1632 |
 | Dzie | 21 | 9 | porokowały | prorokowały | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n1009/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| Dzie | 23 | 23 | W BG1875 ostatnia linijka z wersetu 23 wskoczyła do wersetu 24. | Poprawiono w wydaniu z 1879 | [Skan](https://archive.org/details/biblijawietatoje00wars/page/152/mode/2up?ui=embed&wrapper=false) | BG1879 |
+| Dzie | 23 | 23 | W BG1875 ostatnia linijka z wersetu 23 wskoczyła do wersetu 24 | Poprawiono w wydaniu z 1879 | [Skan](https://archive.org/details/biblijawietatoje00wars/page/152/mode/2up?ui=embed&wrapper=false) | BG1879 |
 | Dzie | 23 | 29 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1288) | BG1632 |
 | Dzie | 27 | 7 | zwolna | z wolna | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1292) | BG1632 |
 | Dzie | 27 | 40 | powietrze | po wietrze | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1293) | BG1632 |
