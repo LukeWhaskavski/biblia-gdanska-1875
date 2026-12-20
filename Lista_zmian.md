@@ -15,7 +15,6 @@
 | 1 Moj | 34 | 20 | brami | bramy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n41/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Moj | 38 | 25 | czyjto | czyj to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=58) | BG1632 |
 | 1 Moj | 40 | 16 | w śnie | we śnie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=59) | BG1632 |
-| 1 Moj | 41 | 32 | pośpiesza | pospiesza | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=61) | BG1632 |
 | 1 Moj | 43 | 8 | abyśmi | abyśmy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=63) | BG1632 |
 | 1 Moj | 48 | 7 | o toć | a toć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=70) | BG1632 |
 | 1 Moj | 49 | 1 | sie | się | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n58/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
