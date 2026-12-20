@@ -30,7 +30,7 @@
 | 2 Moj | 19 | 21 | : | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=93) | Korekta wg. BG1632 - kropka na końcu |
 | 2 Moj | 25 | 19 | Cberuby | Cheruby | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n84/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Moj | 29 | 28 | Aarononwi | Aaronowi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=104) | BG1632 |
-| 2 Moj | 29 | 30 | swiątnicy | świątnicy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n91/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| 2 Moj | 29 | 30 | swiątnicy | świątnicy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n89/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Moj | 29 | 36 | na grzech | za grzech | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=104) | BG1632 |
 | 2 Moj | 32 | 34 | Aniół | Anioł | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=108) | BG1632 |
 | 2 Moj | 33 | 1 | Egipskéj | Egipskiéj | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n93/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -99,7 +99,7 @@
 | Rut | 3 | 10 | Blogosławionaś | Błogosławionaś | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n270/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 8 | 7 | na nimi | nad nimi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=307) | BG1632 |
 | 1 Sam | 13 | 18 | Soboim | Seboim | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=312) | BG1632 |
-| 1 Sam | 16 | 23 | miął | miał | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n288/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| 1 Sam | 16 | 23 | się miął | się miał | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n288/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 17 | 48 | pośpieszył | pospieszył | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=319) | BG1632 |
 | 1 Sam | 17 | 53 | synowi | synowie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=319) | BG1632 |
 | 1 Sam | 19 | 13 | głewę | głowę | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n292/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -120,7 +120,7 @@
 | 1 Król | 13 | 9 | droga | drogą | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n352/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 13 | 15 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=386) | BG1632, BG1810 |
 | 1 Król | 15 | 25 | Izraelski | Izraelskie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=389) | BG1632 |
-| 1 Król | 17 | 14 | oliwi | oliwy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n357/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
+| 1 Król | 17 | 14 | oliwi | oliwy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/350/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 20 | 25 | stoczemy | stoczymy | [Skan](https://archive.org/details/biblijawietatoje00wars/page/354/mode/2up?ui=embed&wrapper=false) | BG1879 |
 | 2 Król | 2 | streszczenie | rodzielił | rozdzielił | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n366/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Król | 2 | 18 | niech | nich | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=402) | BG1632 |
