@@ -16,6 +16,8 @@
 <li>W pojedynczych przypadkach błędy w tekście zostały skorygowane na podstawie tekstu Biblii Brzeskiej.</li>
 </ol>
 <p>Poza wyżej wymienionymi przypadkami niniejszy tekst został wiernie odtworzony na podstawie wydania Biblii Gdańskiej (Warszawa, nakładem Adolfa Kantora, 1875).</p>
+<p>Niemniej z powodu ilości korekt w odniesieniu do oryginalnego tekstu wydania 1875, niniejsze opracowanie należy traktować jako <strong>wydanie 1875, poprawione</strong></p>
+<p>Pełen wykaz miejsc w których dokonano korekty jest zamieszczony poniżej.</p>
 <h2>Wykaz zmian względem wydania 1875</h2>
 <a href="https://github.com/LukeWhaskavski/biblia-gdanska-1875/blob/main/Lista_zmian.md">Lista zmian<a/> oraz poprawek względem wydania drukowanego.
 <h2>Jak korzystać z modułów?</h2>
