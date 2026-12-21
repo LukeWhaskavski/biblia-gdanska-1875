@@ -96,11 +96,7 @@
 | Sędz | 9 | 15 | jeźli | Jeźli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=279) | BG1632 |
 | Sędz | 14 | streszczenie | 16—20 | 15—20 | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n259/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Sędz | 15 | 19 | Duch | duch | | Chodzi o ducha ludzkiego, a nie Bożego. |
-<<<<<<< Updated upstream
-| Sędz | 16 | 5 | przemódz | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=287) | BG1632 |
-=======
 | Sędz | 16 | 5 | przemódz | przemoc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=287) | BG1632, BG1869 |
->>>>>>> Stashed changes
 | Sędz | 19 | 4 | u niego, | u niego (brak przecinka) | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=291) | BG1632/60, BG1980 |
 | Sędz | 19 | 11 | to tego miasta | do tego miasta | [Skan](https://polona.pl/item-view/a03d5c3d-ac9d-48f0-9cb4-77ce7fb6a8cc?page=264) | BG1869 |
 | Sędz | 20 | 32 | miasta | miasta, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=294) | BG1632 |
@@ -188,11 +184,7 @@
 | Ijob | 8 | 17 | ródłem | źrzódłem | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=546) | BG1632 |
 | Ijob | 15 | 18 | mędrzy | mądrzy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=551) | BG1632, BG1810 |
 | Ijob | 21 | 4 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=554) | BG1632 |
-<<<<<<< Updated upstream
-| Ijob | 21 | 14 | Odejde... niź chcemy | Odejdź... nie chcemy | [Skan](https://polona.pl/item-view/53874096-dde8-4616-94da-23e5fe231eb5?page=581) | BG1810 |
-=======
 | Ijob | 21 | 14 | Odejde... niź chcemy | Odejdź... nie chcemy | [Skan](https://polona.pl/item-view/a03d5c3d-ac9d-48f0-9cb4-77ce7fb6a8cc?page=509) | BG1869 |
->>>>>>> Stashed changes
 | Ijob | 29 | 18 | gniazdzie | gniaździe | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=559) | BG1632 |
 | Ijob | 31 | 33 | moja | moje | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=560) | BG1632, BG1810 |
 | Ijob | 32 | 14 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=561) | BG1632 |
@@ -309,10 +301,7 @@
 | Mat | 6 | 4 | widzi, | widzi | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1142) | BG1632 |
 | Mat | 6 | 30 | was? o mało wierni! | was, o małowierni? | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1143) | BG1632 |
 | Mat | 9 | 4 | widcąc | widząc | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1145) | BG1632 |
-<<<<<<< Updated upstream
-=======
 | Mat | 9 | 13 | przyszedł, | przyszedł | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1145) | BG1632 |
->>>>>>> Stashed changes
 | Mat | 13 | 21 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1151) | BG1632 |
 | Mat | 14 | 2 | onto | on to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1152) | BG1632, BG1810 |
 | Mat | 14 | 3 | Herodyjada | Herodyjady | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1152) | BG1632 |
@@ -353,7 +342,7 @@
 | Łuk | 6 | 37 | odpuszcajcie | odpuszczajcie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n927/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Łuk | 7 | 42 | niemieli | nie mieli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1205) | BG1632 |
 | Łuk | 14 | 26 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1216) | BG1632 |
- Łuk | 17 | 4 | siedmkroć | siedm kroć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1219) | BG1632 |
+| Łuk | 17 | 4 | siedmkroć | siedm kroć | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1219) | BG1632 |
 | Łuk | 19 | 38 | . | ! | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1222) | BG1632 |
 | Łuk | 20 | 33 | żona | żoną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1224) | BG1632 |
 | Łuk | 20 | 38 | wszyszy | wszyscy | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1224) | BG1632 |
