@@ -213,7 +213,6 @@
 | Ps | 73 | 16 | tu | to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=604) | BG1632 |
 | Ps | 74 | 22 | ujmyj | ujmij | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=605) | BG1632, BG1869 |
 | Ps | 78 | 10 | zbranial | zbraniali | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n561/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| Ps | 94 | 8 | Zrozumicież | Zrozumijcież | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=616) | Słownik Polszczyzny XVI wieku, BB - Zrozumieycież |
 | Ps | 103 | 22 | jego | jego, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=619) | BG1632 |
 | Ps | 105 | 42 | świetobliwości | świętobliwości | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n576/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Ps | 113 | 3 | nich | niech | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=626) | BG1632, BG1869 |
