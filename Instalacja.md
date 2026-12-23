@@ -1,6 +1,18 @@
 ## Instrukcja instalacji
 
 ### MyBible (Android / iOS)
+
+#### Metoda zalecana — przez dodatkowy rejestr modułów (Android 5.5.0+)
+Pozwala na instalację bezpośrednio z poziomu aplikacji oraz automatyczne pobieranie przyszłych aktualizacji:
+1. Skopiuj link do rejestru modułów:
+   ```text
+   https://raw.githubusercontent.com/LukeWhaskavski/biblia-gdanska-1875/main/mybible/BG1875.registry.json
+   ```
+2. W aplikacji **MyBible** otwórz okno **Moduły**, przejdź do sekcji dodatkowych rejestrów modułów *(menu → Dodatkowe rejestry modułów)*, kliknij znak plusa i dodaj skopiowany adres URL.
+3. Wróć do listy modułów i pobierz przekład **BG1875** tak jak każdy inny moduł w MyBible.
+4. *(Opcjonalnie)* Włącz automatyczne aktualizowanie modułów w ustawieniach MyBible, aby kolejne poprawki pobierały się same.
+
+#### Instalacja ręczna (iOS oraz starsze wersje Androida)
 1. [Pobierz](https://github.com/LukeWhaskavski/biblia-gdanska-1875/releases) oba pliki: `BG1875.SQLite3` oraz `BG1875.commentaries.SQLite3`.
 2. **Android:**
    * Kliknij pobrane pliki w menedżerze plików telefonu i wybierz otwarcie za pomocą aplikacji **MyBible** *(lub użyj opcji importu modułu z poziomu menu **Moduły** w samej aplikacji)*.
