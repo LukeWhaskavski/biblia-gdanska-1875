@@ -1,0 +1,15 @@
+{
+  "url": "https://raw.githubusercontent.com/LukeWhaskavski/biblia-gdanska-1875/main/mybible/BG1875.registry.json",
+  "file_name": "BG1875.registry.json",
+  "description": "Biblia Gdańska, 1875",
+  "modules": [
+    {
+      "download_url": "https://raw.githubusercontent.com/LukeWhaskavski/biblia-gdanska-1875/main/mybible/BG1875.zip",
+      "file_name": "BG1875.zip",
+      "language_code": "pl",
+      "description": "Biblia Gdańska (wydanie z 1875 roku, poprawione)",
+      "update_date": "2025-05-01",
+      "update_info": "(2025-05-01) Pierwsza publikacja modułu"
+    }
+  ]
+}
