@@ -8,7 +8,7 @@
 <ul>
 <li>edycji internetowej <a href="https://spxvi.edu.pl/">Słownika polszczyzny XVI wieku</a> – Instytut Badań Literackich Polskiej Akademii Nauk,</li>
 <li><a href="https://spjs.ijppan.pl/">Słownika pojęciowego języka staropolskiego</a> – Instytut Języka Polskiego Polskiej Akademii Nauk,</li>
-<li>skanów <a href="https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=0">pierwszego wydania</a> Biblii Gdańskiej z 1632 roku.</li>
+<li>skanów <a href="https://archive.org/details/biblijawietatoje00wars/mode/2up?ui=embed&wrapper=false">wydania 1879</a> oraz <a href="https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=0">pierwszego wydania</a> Biblii Gdańskiej z 1632 roku.</li>
 </ul>
 </li>
 <li><strong>Przypadek słowa „snadź / snać”:</strong> W pierwszych czterech księgach Biblii występuje forma „snadź”, natomiast w dalszej części pojawia się forma „snać”. Ponieważ jednak w dostępnych słownikach języka staropolskiego oraz w pierwszym wydaniu obecna jest wyłącznie forma „snadź”, zapis tego słowa został ujednolicony w całym tekście Biblii.</li>
