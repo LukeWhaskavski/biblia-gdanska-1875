@@ -12,15 +12,6 @@ Pozwala na instalację bezpośrednio z poziomu aplikacji oraz automatyczne pobie
 3. Wróć do listy modułów i pobierz przekład **BG1875** tak jak każdy inny moduł w MyBible.
 4. *(Opcjonalnie)* Włącz automatyczne aktualizowanie modułów w ustawieniach MyBible, aby kolejne poprawki pobierały się same.
 
-#### Instalacja ręczna (iOS oraz starsze wersje Androida)
-1. [Pobierz](https://github.com/LukeWhaskavski/biblia-gdanska-1875/releases) oba pliki: `BG1875.SQLite3` oraz `BG1875.commentaries.SQLite3`.
-2. **Android:**
-   * Kliknij pobrane pliki w menedżerze plików telefonu i wybierz otwarcie za pomocą aplikacji **MyBible** *(lub użyj opcji importu modułu z poziomu menu **Moduły** w samej aplikacji)*.
-   * Alternatywnie skopiuj oba pliki bezpośrednio do folderu aplikacji `MyBible` w pamięci urządzenia (w starszych wersjach Androida katalog `MyBible/`, w nowszych `Android/data/ua.mybible/files/MyBible/`).
-3. **iOS (iPhone / iPad):**
-   * W systemowej aplikacji **Pliki** przenieś oba pobrane pliki do folderu **Na moim iPhonie → MyBible** (lub użyj opcji **Udostępnij → MyBible**).
-4. Jeśli moduł nie pojawi się od razu, uruchom ponownie aplikację MyBible i wybierz przekład **BG1875**.
-
 ### mySword (Android)
 1. [Pobierz](https://github.com/LukeWhaskavski/biblia-gdanska-1875/releases) plik `BG1875.bbl.mybible`.
 2. Skopiuj go do folderu z przekładami Biblii w pamięci telefonu: `mysword/bibles/` *(w nowszych wersjach Androida folder może znajdować się w `Android/data/com.riversoft.android.mysword/files/bibles/` lub można go zaimportować bezpośrednio z poziomu aplikacji)*.
