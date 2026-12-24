@@ -117,11 +117,11 @@
 | 1 Sam | 19 | 13 | głewę | głowę | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n292/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 23 | 13 | wszyli | wyszli | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n296/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 23 | 24 | strony | stronie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n297/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| 1 Sam | 26 | 15 | Pana twego | pana twego | [Skan](https://brestbible.eu/new/OT09RegumI.htm#26) | Błąd zecerski w BG, korekta wg. BBłąd zecerski poprawiony w BG1879 |
+| 1 Sam | 26 | 15 | Pana twego | pana twego | [Skan](https://brestbible.eu/new/OT09RegumI.htm#26) | Błąd zecerski w BG, korekta wg. BB |
 | 1 Sam | 28 | 3 | pogrzebli | i pogrzebli | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=332) | BG1632 |
 | 1 Sam | 28 | 8 | Ducha | ducha | [Skan](https://archive.org/details/biblijawietatoje00wars/page/294/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Sam | 13 | 16 | zemną | ze mną | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=349) | BG1632 |
-| 2 Sam | 13 | 32 | Pan | pan | [Skan](https://brestbible.eu/new/OT10RegumII.htm#13) | Błąd zecerski w BG, korekta wg. BBłąd zecerski poprawiony w BG1879 |
+| 2 Sam | 13 | 32 | Pan | pan | [Skan](https://brestbible.eu/new/OT10RegumII.htm#13) | Błąd zecerski w BG, korekta wg. BB |
 | 2 Sam | 21 | 4 | o oto | o to | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=360) | BG1632 |
 | 2 Sam | 22 | streszczenie | Pionska | Piosnka | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n329/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 2 | 32 | Juzdzkiego | Judzkiego | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n336/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
@@ -352,7 +352,7 @@
 | Mat | 27 | 48 | octem | octem; | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1170) | BG1632 |
 | Mark | 1 | streszczenie | kuszouy | kuszony | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n897/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | Mark | 3 | 29 | niema | nie ma | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1175) | BG1632 |
-| Mark | 6 | 38 | dowiedźcie | dowiedzcie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1179) | BG1632, BBłąd zecerski poprawiony w BG1879 |
+| Mark | 6 | 38 | dowiedźcie | dowiedzcie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1179) | BG1632, BB |
 | Mark | 6 | 40 | pięćdziesiąt | po pięćdziesiąt | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1179) | BG1632 |
 | Mark | 6 | 47 | morza | morza, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1179) | BG1632 |
 | Mark | 7 | 3 | niejedzą | nie jedzą | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1179) | BG1632 |
