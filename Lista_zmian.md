@@ -148,7 +148,7 @@
 | 2 Król | 4 | 36 | , | . | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=405) | Korekta wg. BG1632 i BG1869 |
 | 2 Król | 9 | streszczenie | Nabatowe | Nabotowe | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=411) | BG1632 |
 | 2 Król | 17 | 13 | Nąwróćcie | Nawróćcie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n385/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| 2 Król | 18 | 11 | Gazan | Gozan | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=423) | BG1632, Błąd zecerski poprawiony w BG1879 |
+| 2 Król | 18 | 11 | Gazan | Gozan | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=423) | BG1632, BB |
 | 2 Król | 21 | 1 | We dwunastym roku | We dwunastu lat | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=427) | BG1632, BG1869 |
 | 2 Król | 21 | 19 | królawać | królować | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n391/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 2 Król | 23 | 2 | obywatale | obywatele | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=429) | BG1632 |
