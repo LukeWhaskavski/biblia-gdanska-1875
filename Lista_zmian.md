@@ -129,7 +129,7 @@
 | 1 Król | 6 | 7 | z kamiena | z kamienia | [Skan](https://archive.org/details/biblijawietatoje00wars/page/332/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 7 | 8 | Faraonwéj | Faraonowéj | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n341/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 7 | 38 | postawkach | podstawkach | [Skan](https://archive.org/details/biblijawietatoje00wars/page/336/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| 1 Król | 8 | 29 | ktorémeś | którémeś | | Słownik Polszczyzny XVI wieku |
+| 1 Król | 8 | 29 | ktorémeś | którémeś | [Hasło](https://spxvi.edu.pl/indeks/haslo/60591/) | Słownik Polszczyzny XVI wieku |
 | 1 Król | 8 | 54 | Salomon, | Salomon | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n345/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 12 | 16 | mamiotów swoich | namiotów swoich | [Skan](https://archive.org/details/biblijawietatoje00wars/page/344/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Król | 13 | 4 | go, | go. | [Skan](https://archive.org/details/biblijawietatoje00wars/page/344/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
