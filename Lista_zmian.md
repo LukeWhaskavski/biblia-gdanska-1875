@@ -109,7 +109,7 @@
 | Sędz | 20 | 32 | miasta | miasta, | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=294) | BG1632 |
 | Rut | 3 | 10 | Blogosławionaś | Błogosławionaś | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n270/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 8 | 7 | na nimi | nad nimi | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n277/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| 1 Sam | 13 | streszczenie | Sabaa | Gabaa | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=312) | B1632 |
+| 1 Sam | 13 | streszczenie | Sabaa | Gabaa | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=312) | BG1632 |
 | 1 Sam | 13 | 18 | Soboim | Seboim | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=312) | BG1632 |
 | 1 Sam | 15 | 25 | znieść | znieś | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n287/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
 | 1 Sam | 16 | 23 | się miął | się miał | [Skan](https://archive.org/details/biblijawietatoje00wars/page/n288/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
