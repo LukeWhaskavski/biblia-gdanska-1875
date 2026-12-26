@@ -2,7 +2,7 @@
 
 ### MyBible (Android / iOS)
 
-#### Metoda zalecana — przez dodatkowy rejestr modułów (Android 5.5.0+)
+#### Metoda zalecana - przez dodatkowy rejestr modułów (Android 5.5.0+)
 Pozwala na instalację bezpośrednio z poziomu aplikacji oraz automatyczne pobieranie przyszłych aktualizacji:
 1. Skopiuj link do rejestru modułów:
    ```text

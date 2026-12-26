@@ -1,5 +1,5 @@
 <h1>Projekt digitalizacji Biblii Gdańskiej 1875</h1>
-<p>Na początku zrodził się pomysł ponownej digitalizacji Biblii Gdańskiej, po tym, jak odkryłem, że treść dostępna dotychczas w internecie miejscami znacząco odbiega od oryginalnych XIX-wiecznych wydań.</p>
+<p>Na początku zrodził się pomysł ponownej digitalizacji Biblii Gdańskiej, po tym jak odkryłem, że treść dostępna dotychczas w internecie miejscami znacząco odbiega od oryginalnych XIX-wiecznych wydań.</p>
 <p>Jednak zamiast poprawiać już istniejący materiał, poszedłem inną drogą i postanowiłem wykorzystać technologię OCR, aby odtworzyć cyfrowy tekst od zera.</p>
 <p>Przy tym projekcie wybrałem wydanie z 1875 roku ze względu na znacznie lepszą jakość skanów w bibliotece cyfrowej <a href="https://polona.pl/item-view/e6a5607a-8ab5-4a21-8ebd-b6696911129d?page=0">Polona</a>, co przełożyło się na dokładniejszy odczyt. Niemniej samo wydanie z 1875 r. zawiera liczne błędy zecerskie. Z tego względu postanowiłem je skorygować, kierując się jednak niżej omówionymi zasadami.</p>
 <p><strong>Zasady korekty</strong></p>
