@@ -436,7 +436,6 @@
 | Rzym | 8 | 34 | za nimi | za nami | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1302) | BG1632, BG1810, BG1881 |
 | Rzym | 10 | 8 | cóż mówi: | cóż mówi? | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1304) | BG1632, BG1881 |
 | Rzym | 11 | 3 | swoje | twoje | [Skan](https://archive.org/details/biblijawietatoje00wars/page/168/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
-| Rzym | 11 | 30 | niewierzyliście Bogu | byliście nieposłuszni Bogu | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1305) | BG1632 |
 | Rzym | 13 | 3 | przełożoni | przełożeni | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1306) | BG1632, BG1881 |
 | Rzym | 13 | 8 | spółecznie | społecznie | [Skan](https://polona.pl/item-view/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2?page=1307) | BG1632 |
 | Rzym | 14 | 1 | przymujcie | przyjmujcie | [Skan](https://archive.org/details/biblijawietatoje00wars/page/170/mode/2up?ui=embed&wrapper=false) | Błąd zecerski poprawiony w BG1879 |
